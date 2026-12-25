@@ -2,7 +2,7 @@
 HSBC Midcap Fund  (Direct Plan - Growth)
 AMC: HSBC MF | Category: Mid Cap
 Source: https://economictimes.indiatimes.com/hsbc-midcap-fund-direct-plan/mffactsheet/schemeid-16280.cms
-Last updated from sources: 2026-12-24
+Last updated from sources: 2026-12-25
 ======================================================================
 
 [Fund Details]
@@ -19,7 +19,7 @@ Expense Ratio: 1.06%
 Fund Size: Rs. 18,512.78 Cr
 
 [Key Facts]
-Current NAV: The Current Net Asset Value of the HSBC Midcap Fund - Direct Plan as of Dec 23, 2026 is Rs 549.58 for Growth option of its Direct plan.
+Current NAV: The Current Net Asset Value of the HSBC Midcap Fund - Direct Plan as of Dec 24, 2026 is Rs 545.50 for Growth option of its Direct plan.
 Fund Size: The HSBC Midcap Fund - Direct Plan currently holds Assets under Management worth of Rs 18512.78 crore as on Jul 31, 2026.
 Expense ratio: The expense ratio of the fund is 1.06% for Direct plan as on Dec 18, 2026.
 Exit Load: HSBC Midcap Fund - Direct Plan shall attract an Exit Load, "Exit load for units in excess of 10% of the investment, 1% will be charged for redemption within 1 year."
@@ -30,4 +30,4 @@ Investment Objective - The scheme seeks to generate long-term capital growth fro
 
 [Performance (reference only - not for advice)]
 Trailing/Category Returns: Its trailing returns over different time periods are: 24.38% (1yr), 20.16% (3yr), 20.38% (5yr) and 20.14% (since launch). Whereas, Category returns for the same time duration are: 7.31% (1yr), 11.52% (3yr) and 14.73% (5yr).
-Return Since Launch: 20.01%
+Return Since Launch: 19.94%
