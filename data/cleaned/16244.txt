@@ -2,7 +2,7 @@
 SBI ELSS Tax Saver Fund  (Direct Plan - Growth)
 AMC: SBI MF | Category: ELSS
 Source: https://economictimes.indiatimes.com/sbi-elss-tax-saver-fund-direct-plan/mffactsheet/schemeid-16244.cms
-Last updated from sources: 2026-12-27
+Last updated from sources: 2026-12-28
 ======================================================================
 
 [Fund Details]
@@ -15,7 +15,7 @@ Risk Grade: Below Average
 Return Grade: Above Average
 
 [Summary]
-Expense Ratio: 1.24%
+Expense Ratio: 1.25%
 Fund Size: Rs. 32,872.28 Cr
 
 [Key Facts]
