@@ -2,7 +2,7 @@
 Bank of India Flexi Cap Fund  (Direct Plan - Growth)
 AMC: Bank of India MF | Category: Flexi Cap
 Source: https://economictimes.indiatimes.com/bank-of-india-flexi-cap-fund-direct-plan/mffactsheet/schemeid-41018.cms
-Last updated from sources: 2027-01-01
+Last updated from sources: 2027-01-02
 ======================================================================
 
 [Fund Details]
@@ -15,11 +15,11 @@ Risk Grade: Above Average
 Return Grade: High
 
 [Summary]
-Expense Ratio: 0.91%
+Expense Ratio: 0.90%
 Fund Size: Rs. 3,597.87 Cr
 
 [Key Facts]
-Current NAV: The Current Net Asset Value of the Bank of India Flexi Cap Fund - Direct Plan as of Dec 31, 2026 is Rs 42.69 for Growth option of its Direct plan.
+Current NAV: The Current Net Asset Value of the Bank of India Flexi Cap Fund - Direct Plan as of Jan 01, 2027 is Rs 42.66 for Growth option of its Direct plan.
 Fund Size: The Bank of India Flexi Cap Fund - Direct Plan currently holds Assets under Management worth of Rs 3597.87 crore as on Jul 31, 2026.
 Expense ratio: The expense ratio of the fund is 0.91% for Direct plan as on Dec 22, 2026.
 Exit Load: Bank of India Flexi Cap Fund - Direct Plan shall attract an Exit Load, "Exit Load for units in excess of 10% of the investment,1% will be charged for redemption within 3 months."
@@ -30,4 +30,4 @@ Investment Objective - The scheme seeks to generate long term capital appreciati
 
 [Performance (reference only - not for advice)]
 Trailing/Category Returns: Its trailing returns over different time periods are: 11.44% (1yr), 14.24% (3yr), 16.36% (5yr) and 25.14% (since launch). Whereas, Category returns for the same time duration are: 3.01% (1yr), 8.93% (3yr) and 10.63% (5yr).
-Return Since Launch: 24.98%
+Return Since Launch: 24.95%
